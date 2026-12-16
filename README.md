@@ -1,7 +1,7 @@
 # Dark-enhancement-detection
 Shaaz Chandani
 CPS 843 - Computer Vision Final Assignment Code 
-Student number: Shaaz Chandani
+Student number: 501237616
 
 Dataset link: https://drive.google.com/file/d/1BHmPgu8EsHoFDDkMGLVoXIlCth2dW6Yx/view
 
